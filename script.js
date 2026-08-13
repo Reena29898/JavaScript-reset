@@ -13,3 +13,11 @@ const prompt = require("prompt-sync")()
 
 const y = prompt("type something")
 console.log(y)
+
+// Arithematic Operation
+
+const u = "123"
+const t =2
+
+console.log(u * t)
+
